@@ -12,6 +12,26 @@
 
 export const news = [
     {
+      slug: "welcome-fiona-logan-sankey",
+      date: "December 2026",
+      type: "Welcome!",
+      title: "Welcome Fiona!",
+
+      description:
+        "Fiona Logan-Sankey joins the lab as a PhD student in Genetics, Genomics, and Development, studying plumage color variation and evolution in fairywrens.",
+
+      image: "/images/Fiona.jpg",
+      cardImagePosition: "50% 30%",
+      heroImageAspect: "square",
+
+      content: [
+        "Fiona is a PhD student in Genetics, Genomics, and Development interested in the molecular and evolutionary basis of phenotypic diversity.",
+        "After earning her bachelor’s degree in Molecular Biology, with a minor in Environmental Studies, at Princeton University, she worked as a laboratory technician at the Stanford University School of Medicine before coming to Cornell in 2026.",
+        "Her research integrates computational, experimental, and field-based approaches to study plumage color variation and evolution in fairywrens and other passerine birds.",
+        "Welcome to the Enbody Lab, Fiona!"
+      ],
+    },
+    {
       slug: "welcome-jaime-ortiz-pachar",
       date: "2026",
       type: "Welcome!",
